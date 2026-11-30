@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-11-30T01:44:33.136630Z",
+    "generated_at": "2026-11-30T23:51:28.540520Z",
     "source": "https://www.hungryjacks.com.au/api/storelist",
     "count": 507
   },
@@ -2771,7 +2771,7 @@
         "name": "Nicholls",
         "suburb": "Nicholls",
         "state": "ACT",
-        "address": "34-38 O?Hanlon Place",
+        "address": "34-38 O Hanlon Place",
         "postcode": "2913",
         "phone": "",
         "is24x7": false,
