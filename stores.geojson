@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-11-30T23:51:28.540520Z",
+    "generated_at": "2026-12-02T12:07:32.959191Z",
     "source": "https://www.hungryjacks.com.au/api/storelist",
     "count": 507
   },
@@ -17,7 +17,7 @@
       },
       "properties": {
         "store_id": "8006",
-        "name": "Perth Airport T3",
+        "name": "Perth Airport - Qantas Domestic Landside T3",
         "suburb": "Perth Airport",
         "state": "WA",
         "address": "Terminal 3  Landside, Brearley Avenue",
@@ -9299,7 +9299,7 @@
       },
       "properties": {
         "store_id": "8000",
-        "name": "Perth Virgin",
+        "name": "Perth Airport - Virgin Domestic Airside T1",
         "suburb": "Perth Airport",
         "state": "WA",
         "address": "Site 1.C.209 Virgin Domestic P",
@@ -9614,7 +9614,7 @@
       },
       "properties": {
         "store_id": "8005",
-        "name": "Perth Domestic Airport",
+        "name": "Perth Airport - Domestic Landside T2",
         "suburb": "Perth Airport",
         "state": "WA",
         "address": "(T2) Terminal 2 Landside",
@@ -9782,7 +9782,7 @@
       },
       "properties": {
         "store_id": "8001",
-        "name": "Perth International Airport",
+        "name": "Perth Airport - International Landside T1",
         "suburb": "Perth International Airport",
         "state": "WA",
         "address": "7 Miller Rd",
