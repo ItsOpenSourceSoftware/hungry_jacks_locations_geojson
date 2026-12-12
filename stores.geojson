@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-10T21:43:58.063333Z",
+    "generated_at": "2026-12-12T04:54:50.739761Z",
     "source": "https://www.hungryjacks.com.au/api/storelist",
     "count": 507
   },
@@ -4558,7 +4558,7 @@
         "state": "NSW",
         "address": "1717 Yass Valley Way",
         "postcode": "2582",
-        "phone": "",
+        "phone": "6137 1038",
         "is24x7": false,
         "drive_thru": true
       }
